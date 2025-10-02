@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Landing Page Demo</title>
+  <meta name="description" content="Simple responsive landing page demo built with HTML, CSS and JS.">
+  <!-- Optional Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">Landing Page</a>
+
+      <nav id="primary-nav" class="nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false">
+        <span class="sr-only">Open menu</span>
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1>Build something beautiful — fast.</h1>
+          <p class="lead">A simple, responsive landing page template. Learn layout, spacing, responsiveness, and basic interactions.</p>
+          <div class="hero-cta">
+            <a href="#features" class="btn primary">Get Started</a>
+            <a href="#contact" class="btn ghost">Contact Us</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <!-- Replace with your image -->
+          <img src="assets/placeholder-hero.jpg" alt="Product demo screenshot" />
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="section">
+      <div class="container">
+        <h2 class="section-title">Features</h2>
+        <div class="features-grid">
+          <article class="card">
+            <h3>Responsive</h3>
+            <p>Auto-adjusting grid and flex layouts keep things tidy on any screen.</p>
+          </article>
+          <article class="card">
+            <h3>Accessible</h3>
+            <p>Semantic HTML and visible focus states for keyboard users.</p>
+          </article>
+          <article class="card">
+            <h3>Easy to Customize</h3>
+            <p>Clear CSS variables and sensible spacing scale.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA STRIP -->
+    <section class="cta-strip">
+      <div class="container cta-inner">
+        <h3>Ready to ship your first landing page?</h3>
+        <a href="#contact" class="btn primary">Start a project</a>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS + CONTACT -->
+    <section id="testimonials" class="section">
+      <div class="container">
+        <h2 class="section-title">What people say</h2>
+        <div class="testimonials">
+          <blockquote class="testimonial">"Simple and clean — built our MVP in a day."</blockquote>
+          <blockquote class="testimonial">"Great starter template for learning layout."</blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contact us</h2>
+        <form id="contact-form" class="contact-form" novalidate>
+          <label>
+            Name
+            <input type="text" name="name" id="name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" id="email" required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" id="message" rows="4" required></textarea>
+          </label>
+          <button type="submit" class="btn primary">Send</button>
+          <p id="form-msg" class="form-msg" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> BrandName — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
